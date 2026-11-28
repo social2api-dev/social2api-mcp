@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "social2api-local-mcp"
+version = "0.1.0"
+description = "Local stdio MCP for Social2API"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.25,<2"]
+readme = "README.md"
+
+[project.scripts]
+social2api-mcp = "social2api_mcp:main"
+
+[tool.setuptools]
+py-modules = ["social2api_mcp_client", "social2api_mcp"]
